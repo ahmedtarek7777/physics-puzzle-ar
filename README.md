@@ -1,0 +1,9 @@
+# لعبة بازل فيزياء
+
+اقذف كور وهد الهياكل زي Angry Birds بمحرك فيزياء.
+
+مشروع ثابت من غير بناء. للتجربة محليًا: `python -m http.server 8000`
+
+النسخة الإنجليزية: https://github.com/ahmedtarek7777/physics-puzzle-en
+
+مستخرج من: https://github.com/ahmedtarek7777/My-Arabic-Portfolio
